@@ -440,7 +440,7 @@ if __name__ == "__main__":
         ("agrotech", "Agrotech", ["Sensores Arduino e análise de dados em Python", "para apoiar a agricultura familiar."],
          ["Arduino", "Python", "Dados"], "chagoi", "農", False, False),
         ("star-wars", "Star Wars: Jogo da Memória", ["Jogo da memória com personagens de A Guerra dos Clones."],
-         ["HTML", "CSS", "JavaScript"], "asagi", "星", False, False),
+         ["HTML", "CSS", "JavaScript"], "asagi", "星", True, True),
     ]
     for i, (slug, t, l, tg, p, k, d, v) in enumerate(projetos, 1):
         card(i, slug, t, l, tg, p, k, d, v)
